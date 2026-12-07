@@ -16,7 +16,7 @@ The basic steps are
 4. [[define-the-next-action]]
 5. [[follow-the-two-minute-rule]]
 6. [[create-projects-if-a-task-has-two-or-more-steps]]
-7. [[Keep a list of all active projects]]
+7. [[keep-a-list-of-all-active-projects]]
 8. [[Keep a someday maybe list]]
 9. Run a [[Weekly-Review]].
 

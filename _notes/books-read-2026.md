@@ -44,8 +44,9 @@ permalink: /books26
 36. *Exhalation* - [[Ted Chiang]]
 37. *A Guest in the House* - E. M. Carroll
 38. *Piranesi*  - Susanna Clarke
-39. *The Loney* - Andrew Michael Hurley
+39. *[[The Loney by Andrew Michael Hurley 2015]]
 40. *Fever Dream* -[[Samantha Schweblin]] translated by Megan McDowell
-41. *The Black Cloud* - Fred Hoyle
+41. [[the-black-cloud-fred-hoyle-1957]]
 42. *Glass Town* - Isabel Greenberg
 43. *Devil's Day* - Andrew Michael Hurley
+44. *In Ascension* - Martin MacInnes 

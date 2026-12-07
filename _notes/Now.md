@@ -7,21 +7,24 @@ permalink: /now
 
 # Now
 
-*Updated on 16/11/2026*
+*Updated on 07/12/2026*
 
 ## Life
 
 - All getting quite chilly.
-- Looking ahead to exciting trips next year.
+- Planning an exciting trip next year.
+- Winding down the year, looking forward to a break.
+
 ## Working on
 
 - Writing a new [[Zine]] / pamphlet about driving and death. In final editing stages - now put together into a google doc and formatted.
 - Remembering how to write silly little poems, usually on my lunchbreak.
 - Making a card deck for poetry editing
+
 ## Reading
 
 - [[Ulysses-James-Joyce-1922]] (re-read)
-- *In Ascension* - Martin MacInniss
+- *The Owl Service* - Alan Garner
 
 Here's everything I've read this year- [[books-read-2026]]
 
